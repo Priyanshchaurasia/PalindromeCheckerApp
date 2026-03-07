@@ -1,14 +1,4 @@
-/**
- * MAIN CLASS - UseCase1PalindromeCheckerApp
- * Use Case 1: Application Entry & Welcome Message
- *
- * This class represents the entry point of the
- * Palindrome Checker Management System.
- *
- * It displays:
- * - Application name
- * - Application version
- */
+
 
 public class UseCase1PalindromeCheckerApp {
 

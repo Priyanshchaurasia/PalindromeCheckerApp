@@ -1,13 +1,4 @@
-/**
- * ====================================================
- * USE CASE 2 - Hardcoded Palindrome Check
- * ====================================================
- *
- * Goal:
- * Display whether a hardcoded string is a palindrome.
- *
- * @version 1.0
- */
+
 
 public class UseCase2HardcodedPalindromeCheck {
 

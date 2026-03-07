@@ -2,14 +2,7 @@ import java.util.LinkedList;
 import java.util.Queue;
 import java.util.Stack;
 
-/**
- * =====================================================
- * USE CASE 6 - FIFO vs LIFO Demonstration
- * =====================================================
- *
- * Goal:
- * Demonstrate FIFO vs LIFO using Queue and Stack.
- */
+
 
 public class UseCase6QueueVsStackPalindrome {
 

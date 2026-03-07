@@ -1,13 +1,5 @@
 import java.util.Stack;
 
-/**
- * =====================================================
- * USE CASE 5 - Palindrome Check Using Stack
- * =====================================================
- *
- * Goal:
- * Use stack to reverse characters and validate palindrome.
- */
 
 public class UseCase5PalindromeUsingStack {
 

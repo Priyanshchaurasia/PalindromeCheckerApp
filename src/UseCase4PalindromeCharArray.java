@@ -1,12 +1,4 @@
-/**
- * =====================================================
- * USE CASE 4 - Palindrome Check Using Character Array
- * =====================================================
- *
- * Goal:
- * Convert string to character array and compare characters
- * using the two-pointer technique.
- */
+
 
 public class UseCase4PalindromeCharArray {
 

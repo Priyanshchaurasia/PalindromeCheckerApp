@@ -1,11 +1,4 @@
-/**
- * =====================================================
- * USE CASE 3 - Palindrome Check Using String Reversal
- * =====================================================
- *
- * Goal:
- * Check whether a string is a palindrome by reversing it.
- */
+
 
 public class UseCase3PalindromeReverseLoop {
 

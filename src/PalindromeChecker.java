@@ -1,26 +1,23 @@
 import java.util.Scanner;
-
 public class PalindromeChecker {
 
-    public static void main(String[] args) {
+    public boolean checkPalindrome(String word) {
 
-        Scanner scanner = new Scanner(System.in);
+        int left = 0;
+        int right = word.length() - 1;
 
-        System.out.print("Enter a word: ");
-        String input = scanner.nextLine();
+        while (left < right) {
 
-        String reversed = "";
+            if (word.charAt(left) != word.charAt(right)) {
+                return false;
+            }
 
-        for (int i = input.length() - 1; i >= 0; i--) {
-            reversed =reversed + input.charAt(i);
+            left++;
+            right--;
+
         }
 
-        if (input.equalsIgnoreCase(reversed)) {
-            System.out.println("It is a palindrome");
-        } else {
-            System.out.println("It is NOT a palindrome");
-        }
-
-        scanner.close();
+        return true;
     }
+
 }
